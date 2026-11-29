@@ -158,8 +158,7 @@ Symbolic (115 Rows) | Code : SYM
 | Backward/Undo/Previous | OO |
 | Record/Record Physical Address/Auto Saved Internal/Stored/Sync/Saved Address/Auto Generate Metadata and File Content | PP |
 | Online/Connect/Connected/Link/Url | SS |
-| Offline/Disconnect/Disconnected/Source/Resource/Date and Time/Calendar/All List url and Domain
- | TT |
+| Offline/Disconnect/Disconnected/Source/Resource/Date and Time/Calendar/All List url and Domain | TT |
 | Streaming/Live/Live Streaming/Internet/Network/Communication | UU |
 | Cut/Copy/Paste/Clear/Short/Filter/Format/Contents/Erase | YY |
 | Read/Address/Editor/Modify/Executable/All List Table/Execute/Importing | aZ |
