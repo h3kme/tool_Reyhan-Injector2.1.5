@@ -1,5 +1,3 @@
-File name: tool_Reyhan-Injector2.1.5.txt
-Language: 
 Name Long: Reyhan Jr. Physical Address Injector and Converter/Exchange Code 2.0
 Name Short: Reyhan Jr. Injector 2.0
 Author code / CODEOWNERS : Reyhan a.k.a Reyhan Jr.
@@ -10,6 +8,7 @@ Basic Purpose : Known enough Themselve As tool made of Reyhan alias known name R
 including different Instagram account of Taylor Swift is @taylorswift and Joe Biden is @joebiden and Reyhan alias known name Reyhan Jr. is @reyhaaann.jr and kind of something and else or so on so or etc.
 dan kalau kemampuan nyo aplikasi nyo sek ndisek ahadong aplikasi taka ayodance mobile tu kan kok nyo ado mah mode story nyo tu itu tu dan satiok taka aplikasi tu bisa terbilang cukup mambaco story atau hal hal lainnyo mah
 itu tu terbilang cukuik baik untuak tool iko ko daripado satiok dari masing masing tu, entah itu lah bajalan atau di lain lain hari nantinyo.
+
 
 
 Alphabet (54 Rows) | Code : AL
@@ -70,6 +69,7 @@ Alphabet (54 Rows) | Code : AL
 | Space | FF |
 | Blank | CC |
 
+
 Numeric (11 Rows) | Code : NM
 | Function / Action / Shortcut / Hotkey | Converter / Exchange / Feature Option / Translate / Decoding / Code|
 |---|---|
@@ -84,6 +84,7 @@ Numeric (11 Rows) | Code : NM
 | 8 | AA |
 | 9 | XX |
 | 10 | VV |
+
 
 Symbolic (115 Rows) | Code : SYM
 | Function / Action / Shortcut / Hotkey | Converter / Exchange / Feature Option / Translate / Decoding / Code |
@@ -157,8 +158,7 @@ Symbolic (115 Rows) | Code : SYM
 | Backward/Undo/Previous | OO |
 | Record/Record Physical Address/Auto Saved Internal/Stored/Sync/Saved Address/Auto Generate Metadata and File Content | PP |
 | Online/Connect/Connected/Link/Url | SS |
-| Offline/Disconnect/Disconnected/Source/Resource/Date and Time/Calendar/All List url and Domain
- | TT |
+| Offline/Disconnect/Disconnected/Source/Resource/Date and Time/Calendar/All List url and Domain | TT |
 | Streaming/Live/Live Streaming/Internet/Network/Communication | UU |
 | Cut/Copy/Paste/Clear/Short/Filter/Format/Contents/Erase | YY |
 | Read/Address/Editor/Modify/Executable/All List Table/Execute/Importing | aZ |
@@ -196,7 +196,7 @@ Symbolic (115 Rows) | Code : SYM
 | ® | 6P |
 | © | 5O |
 | % | 4N |
-| \\ | 3M |
+| \ | 3M |
 | } | 2L |
 | { | 1K |
 | = | 0J |
@@ -205,22 +205,31 @@ Symbolic (115 Rows) | Code : SYM
 | ¥ | 7G |
 | € | 6F |
 
+
 Digital Version ( 1 Row ) | Code : DG
 | Function / Action / Shortcut / Hotkey | Converter / Exchange / Feature Option / Translate / Decoding / Code|
 |---|---|
 |Digital Version | DG |
+
 
 Non-Digital Version ( 1 Row ) | Code : ND
 | Function / Action / Shortcut / Hotkey | Converter / Exchange / Feature Option / Translate / Decoding / Code |
 |---|---|
 | Non-Digital Version | ND |
 
+
+
 Physical Version ( 1 Row ) | Code : PHY
 | Function / Action / Shortcut / Hotkey | Converter / Exchange / Feature Option / Translate / Decoding / Code|
 |---|---|
 |Physical Version | PHY |
 
+
 Non-Physical Version ( 1 Row ) | Code : 
 | Function / Action / Shortcut / Hotkey | Converter / Exchange / Feature Option / Translate / Decoding / Code |
 |---|---|
 | Non-Physical Version | NPH|
+
+
+
+
