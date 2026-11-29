@@ -101,7 +101,7 @@ Symbolic (115 Rows) | Code : SYM
 | Alt/Alternative/Apply| 1h |
 | Esc/Escape | 2i |
 | Enter/OK/Select/Set Process/Set Physical Address/Click/Multi-Select| 3j |
-| Insert/Converter/Exchange/Set Memory Physical Address|All List Readable of Kind Language|All List Readable of Machine Language|All List Human Readable of Language/Human/Plants/Animal| 4k |
+| Insert/Converter/Exchange/Set Memory Physical Address/All List Readable of Kind Language/All List Readable of Machine Language/All List Human Readable of Language/Human/Plants/Animal| 4k |
 | Home/Prt sc/Sys rq | 5l |
 | Page Up /Seen/Exist/Show/Rows/Raw | 6m |
 | Page Down/Unseen/Not Exist/Hide | 7n |
