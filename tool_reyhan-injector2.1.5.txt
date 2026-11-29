@@ -1,4 +1,3 @@
-
 Name Long: Reyhan Jr. Physical Address Injector and Converter/Exchange Code 2.0
 Name Short: Reyhan Jr. Injector 2.0
 Author code / CODEOWNERS : Reyhan a.k.a Reyhan Jr.
@@ -159,8 +158,7 @@ Symbolic (115 Rows) | Code : SYM
 | Backward/Undo/Previous | OO |
 | Record/Record Physical Address/Auto Saved Internal/Stored/Sync/Saved Address/Auto Generate Metadata and File Content | PP |
 | Online/Connect/Connected/Link/Url | SS |
-| Offline/Disconnect/Disconnected/Source/Resource/Date and Time/Calendar/All List url and Domain
- | TT |
+| Offline/Disconnect/Disconnected/Source/Resource/Date and Time/Calendar/All List url and Domain | TT |
 | Streaming/Live/Live Streaming/Internet/Network/Communication | UU |
 | Cut/Copy/Paste/Clear/Short/Filter/Format/Contents/Erase | YY |
 | Read/Address/Editor/Modify/Executable/All List Table/Execute/Importing | aZ |
@@ -231,7 +229,6 @@ Non-Physical Version ( 1 Row ) | Code :
 | Function / Action / Shortcut / Hotkey | Converter / Exchange / Feature Option / Translate / Decoding / Code |
 |---|---|
 | Non-Physical Version | NPH|
-
 
 
 
